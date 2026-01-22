@@ -1,0 +1,3667 @@
+[
+{
+  "galleryImgs": [
+    "https://ik.imagekit.io/teh6pz4rx/adboard-booking-api/adboard-images/publisherid-MSS2ZA3P/IMG_20240215_101522_Ouv7yWhYt.jpg",
+    "https://ik.imagekit.io/teh6pz4rx/adboard-booking-api/adboard-images/publisherid-MSS2ZA3P/IMG_20240215_101521_jzYyIOpGQ.jpg"
+  ],
+  "title": "Ad Space Available at Oyo Workspace - Hitech, HITEC City, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 15000,
+  "id": "68d13af2142209a755c4964d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13af2142209a755c4964e"
+  ],
+  "landmark": {
+    "lat": 17.4434646,
+    "lng": 78.3771953
+  },
+  "discountedPricing": {
+    "pricePerDay": 720,
+    "pricePerMonth": 18000
+  },
+  "pricePerDay": 600,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 600,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 720
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 5040
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 600,
+        "savings": 0,
+        "totalPrice": 18000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Advertise at NSL Centrum Mall, KPHB, Hyderabad - Prime Location",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 30000,
+  "id": "68d13d35142209a755c49675",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d36142209a755c49676"
+  ],
+  "landmark": {
+    "lat": 17.4831749,
+    "lng": 78.3932324
+  },
+  "discountedPricing": {
+    "pricePerDay": 1200,
+    "pricePerMonth": 30000
+  },
+  "pricePerDay": 1200,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "SHOPPERS",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 15000,
+    "likelyPurchaseCategories": [
+      "FASHION",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1200,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 1440
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 10080
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1200,
+        "savings": 0,
+        "totalPrice": 36000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "CYBER TOWERS in Sanali Lnfo Park",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ada935c20de43e702beb",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2adaa35c20de43e702bec"
+  ],
+  "landmark": {
+    "lat": 17.4261508,
+    "lng": 78.42171739999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 15000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "HEALTHWARE in Serene  8-2-623/A  And  No 10 Banjara Hills",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2adb535c20de43e702bed",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2adb635c20de43e702bee"
+  ],
+  "landmark": {
+    "lat": 17.4159633,
+    "lng": 78.4463081
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "SHOPPERS",
+      "PATIENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB",
+      "FINTECH"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "High Visibility Ad Pods at Meenakshi Tech Park, Gachibowli",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 40000,
+  "id": "68d13cdb142209a755c49669",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13cdc142209a755c4966a"
+  ],
+  "landmark": {
+    "lat": 17.4435542,
+    "lng": 78.3694677
+  },
+  "discountedPricing": {
+    "pricePerDay": 1600,
+    "pricePerMonth": 40000
+  },
+  "pricePerDay": 1600,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "EDTECH",
+      "FASHION",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1600,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1920,
+        "savings": 0,
+        "totalPrice": 1920
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1920,
+        "savings": 0,
+        "totalPrice": 13440
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1600,
+        "savings": 0,
+        "totalPrice": 48000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "COMMVAULT SYSTEMS - ATRIA BLOCK in COMMVAULT SYSTEMS - ATRIA BLOCK HYD",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ae5735c20de43e702c07",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae5835c20de43e702c08"
+  ],
+  "landmark": {
+    "lat": 17.43529,
+    "lng": 78.385097
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Prime Ad Space at DSL ABACUS IT PARK POD, Uppal, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 27000,
+  "id": "68d13db3142209a755c49687",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13db4142209a755c49688"
+  ],
+  "landmark": {
+    "lat": 17.4015441,
+    "lng": 78.5681716
+  },
+  "discountedPricing": {
+    "pricePerDay": 1080,
+    "pricePerMonth": 27000
+  },
+  "pricePerDay": 1080,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1080,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1296,
+        "savings": 0,
+        "totalPrice": 1296
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1296,
+        "savings": 0,
+        "totalPrice": 9072
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1080,
+        "savings": 0,
+        "totalPrice": 32400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Advertise at Meenakshi Tech Park, Gachibowli, Hyderabad - 11 Screens, High Impressions",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 82500,
+  "id": "68d13d43142209a755c49677",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d44142209a755c49678"
+  ],
+  "landmark": {
+    "lat": 17.4433571,
+    "lng": 78.38221109999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 3300,
+    "pricePerMonth": 82500
+  },
+  "pricePerDay": 3300,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 3300,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 3960,
+        "savings": 0,
+        "totalPrice": 3960
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 3960,
+        "savings": 0,
+        "totalPrice": 27720
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 3300,
+        "savings": 0,
+        "totalPrice": 99000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "PEPSICO GLOBAL in PEPSICO GLOBAL - HYD",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 54000,
+  "id": "68d2adf235c20de43e702bf7",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2adf335c20de43e702bf8"
+  ],
+  "landmark": {
+    "lat": 17.40431425877937,
+    "lng": 78.33045358389693
+  },
+  "discountedPricing": {
+    "pricePerDay": 2592,
+    "pricePerMonth": 64800
+  },
+  "pricePerDay": 2160,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 2160,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 2592,
+        "savings": 0,
+        "totalPrice": 2592
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 2592,
+        "savings": 0,
+        "totalPrice": 18144
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 2160,
+        "savings": 0,
+        "totalPrice": 64800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "JUDGE INDIA SOLUTIONS in International Tech Park",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2aefc35c20de43e702c23",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aefd35c20de43e702c24"
+  ],
+  "landmark": {
+    "lat": 17.4357059,
+    "lng": 78.38314489999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Ad Advertising in Raheja IT Park Tower 3, Hyderabad - 2 Screens",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 18000,
+  "id": "68d13d7a142209a755c4967f",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d7b142209a755c49680"
+  ],
+  "landmark": {
+    "lat": 17.4425419,
+    "lng": 78.3816452
+  },
+  "discountedPricing": {
+    "pricePerDay": 720,
+    "pricePerMonth": 18000
+  },
+  "pricePerDay": 720,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 720,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 864
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 6048
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 21600
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "KEKA TEOLOGIES in KEKA TECHNOLOGIES - HYD",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2af0a35c20de43e702c25",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af0b35c20de43e702c26"
+  ],
+  "landmark": {
+    "lat": 17.4385473,
+    "lng": 78.3643467
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Ad Space at Symbyont Smart Space Aurobindo Orbit, HITEC City, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 18000,
+  "id": "68d13d18142209a755c49671",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d19142209a755c49672"
+  ],
+  "landmark": {
+    "lat": 17.4340458,
+    "lng": 78.3763998
+  },
+  "discountedPricing": {
+    "pricePerDay": 720,
+    "pricePerMonth": 18000
+  },
+  "pricePerDay": 720,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "SHOPPERS",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 720,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 864
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 6048
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 21600
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ZEPTO - AMEENPUR in Sairam Enclave",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ad6235c20de43e702bdf",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ad6335c20de43e702be0"
+  ],
+  "landmark": {
+    "lat": 17.5277988,
+    "lng": 78.3218637
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "SHOPPERS",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS",
+      "HOME_UPGRADES"
+    ],
+    "affluenceTiers": [
+      "MASS",
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "SOFTILITY TECH in Cyber Gateway",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2ae7735c20de43e702c0d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae7735c20de43e702c0e"
+  ],
+  "landmark": {
+    "lat": 17.432,
+    "lng": 78.411
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Cyberabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "PEOPLE MEDIA in PEOPLE MEDIA - HYD",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ad8e35c20de43e702be7",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ad8f35c20de43e702be8"
+  ],
+  "landmark": {
+    "lat": 17.433346,
+    "lng": 78.387276
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "SHOPPERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FASHION",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "VERIZON - ORION BUILDING in Building# 09 Mindspace",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 18000,
+  "id": "68d2ae4b35c20de43e702c05",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae4c35c20de43e702c06"
+  ],
+  "landmark": {
+    "lat": 17.4412681,
+    "lng": 78.3806213
+  },
+  "discountedPricing": {
+    "pricePerDay": 864,
+    "pricePerMonth": 21600
+  },
+  "pricePerDay": 720,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 720,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 864
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 864,
+        "savings": 0,
+        "totalPrice": 6048
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 21600
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Amazon - Laxmi Infobahn Hyd in Laxmi Infobahn Private Limited",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 49500,
+  "id": "68d2ade835c20de43e702bf5",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ade935c20de43e702bf6"
+  ],
+  "landmark": {
+    "lat": 17.3933,
+    "lng": 78.3411
+  },
+  "discountedPricing": {
+    "pricePerDay": 2376,
+    "pricePerMonth": 59400
+  },
+  "pricePerDay": 1980,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EVS",
+      "HOME_UPGRADES",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1980,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 2376,
+        "savings": 0,
+        "totalPrice": 2376
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 2376,
+        "savings": 0,
+        "totalPrice": 16632
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1980,
+        "savings": 0,
+        "totalPrice": 59400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Ad Space in Meenakshi Tech Park, Gachibowli, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 108000,
+  "id": "68d13d51142209a755c49679",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d52142209a755c4967a"
+  ],
+  "landmark": {
+    "lat": 17.4435542,
+    "lng": 78.3694677
+  },
+  "discountedPricing": {
+    "pricePerDay": 4320,
+    "pricePerMonth": 108000
+  },
+  "pricePerDay": 4320,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 4320,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 5184,
+        "savings": 0,
+        "totalPrice": 5184
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 5184,
+        "savings": 0,
+        "totalPrice": 36288
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 4320,
+        "savings": 0,
+        "totalPrice": 129600
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "AWFIS - AUROBINDO ORBIT in Aurobindo Orbit",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ae1b35c20de43e702bfd",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae1c35c20de43e702bfe"
+  ],
+  "landmark": {
+    "lat": 17.4340458,
+    "lng": 78.3763998
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "SMARTWORKS - MINDSPACE in Mindspace",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2af4935c20de43e702c2f",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af4a35c20de43e702c30"
+  ],
+  "landmark": {
+    "lat": 17.4415606,
+    "lng": 78.3796417
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "TRAVEL",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Advertise in HITEC City at Purva Summit Tech Park, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 9000,
+  "id": "68d13d6d142209a755c4967d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d6e142209a755c4967e"
+  ],
+  "landmark": {
+    "lat": 17.4537331,
+    "lng": 78.3706029
+  },
+  "discountedPricing": {
+    "pricePerDay": 360,
+    "pricePerMonth": 9000
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "HOME_UPGRADES",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "VISTEX ASIA - PACIFIC in Dsr Corporate Centre",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 13500,
+  "id": "68d2ae9a35c20de43e702c13",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae9a35c20de43e702c14"
+  ],
+  "landmark": {
+    "lat": 17.447241,
+    "lng": 78.397945
+  },
+  "discountedPricing": {
+    "pricePerDay": 648,
+    "pricePerMonth": 16200
+  },
+  "pricePerDay": 540,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 540,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 648,
+        "savings": 0,
+        "totalPrice": 648
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 648,
+        "savings": 0,
+        "totalPrice": 4536
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 540,
+        "savings": 0,
+        "totalPrice": 16200
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ICE DATA SERVICES in ICE DATA SERVICES - HYD",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 58500,
+  "id": "68d2aed435c20de43e702c1d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aed535c20de43e702c1e"
+  ],
+  "landmark": {
+    "lat": 17.4327354,
+    "lng": 78.37540109999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 2808,
+    "pricePerMonth": 70200
+  },
+  "pricePerDay": 2340,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 2340,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 2808,
+        "savings": 0,
+        "totalPrice": 2808
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 2808,
+        "savings": 0,
+        "totalPrice": 19656
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 2340,
+        "savings": 0,
+        "totalPrice": 70200
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "SURVEY SAMPLING INTERNATIONAL in Block No-I My Home Hub",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ae3f35c20de43e702c03",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae4035c20de43e702c04"
+  ],
+  "landmark": {
+    "lat": 17.44991738758887,
+    "lng": 78.38305154502633
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ANSR - NORTHERN TOOLS in International Tech Park",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2aef035c20de43e702c21",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aef135c20de43e702c22"
+  ],
+  "landmark": {
+    "lat": 17.4357059,
+    "lng": 78.3831449
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS",
+      "HOME_UPGRADES"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Billboard in Awfis - Prestige Skytech, Nanakramguda",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 15000,
+  "id": "68d13d88142209a755c49681",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d89142209a755c49682"
+  ],
+  "landmark": {
+    "lat": 17.4140039,
+    "lng": 78.3382331
+  },
+  "discountedPricing": {
+    "pricePerDay": 600,
+    "pricePerMonth": 15000
+  },
+  "pricePerDay": 600,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 600,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 720
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 5040
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 600,
+        "savings": 0,
+        "totalPrice": 18000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ANSR - NEXITY TOWER in Nexity",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2af7935c20de43e702c37",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af7a35c20de43e702c38"
+  ],
+  "landmark": {
+    "lat": 17.4302308,
+    "lng": 78.3833715
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "MICROSOFT CAMPUS in Microsoft Campus",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 22500,
+  "id": "68d2b29f35c20de43e702cb5",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2b29f35c20de43e702cb6"
+  ],
+  "landmark": {
+    "lat": 17.4260645,
+    "lng": 78.3346468
+  },
+  "discountedPricing": {
+    "pricePerDay": 1080,
+    "pricePerMonth": 27000
+  },
+  "pricePerDay": 900,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EVS"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 900,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1080,
+        "savings": 0,
+        "totalPrice": 1080
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1080,
+        "savings": 0,
+        "totalPrice": 7560
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 900,
+        "savings": 0,
+        "totalPrice": 27000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Digital Ad Display in DSL ABACUS IT PARK, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 30000,
+  "id": "68d13da3142209a755c49685",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13da4142209a755c49686"
+  ],
+  "landmark": {
+    "lat": 17.3996936,
+    "lng": 78.5555705
+  },
+  "discountedPricing": {
+    "pricePerDay": 1200,
+    "pricePerMonth": 30000
+  },
+  "pricePerDay": 1200,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "EDTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1200,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 1440
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 10080
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1200,
+        "savings": 0,
+        "totalPrice": 36000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "BFIL in Hetro Tower",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 36000,
+  "id": "68d2aebd35c20de43e702c19",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aebd35c20de43e702c1a"
+  ],
+  "landmark": {
+    "lat": 17.4299323,
+    "lng": 78.4275278
+  },
+  "discountedPricing": {
+    "pricePerDay": 1728,
+    "pricePerMonth": 43200
+  },
+  "pricePerDay": 1440,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1440,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1728,
+        "savings": 0,
+        "totalPrice": 1728
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1728,
+        "savings": 0,
+        "totalPrice": 12096
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 43200
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "PEOPLE MEDIA - BANJARA HILLS in PEOPLE MEDIA - BANJARA HILLS",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ad8335c20de43e702be5",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ad8435c20de43e702be6"
+  ],
+  "landmark": {
+    "lat": 17.41753953002837,
+    "lng": 78.42357888603424
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "SHOPPERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FASHION",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "LOGNORMAL ANALYTICS in Csr Estate",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ae6235c20de43e702c09",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae6335c20de43e702c0a"
+  ],
+  "landmark": {
+    "lat": 17.44549,
+    "lng": 78.38520079999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "HETTICH INDIA ERABAD in Sai Krishna",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ad9a35c20de43e702be9",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ad9a35c20de43e702bea"
+  ],
+  "landmark": {
+    "lat": 17.4090571,
+    "lng": 78.45402899999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "SHOPPERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "HOME_UPGRADES",
+      "FINTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "SMARTSOC SOLUTIONS in Mindspace",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2af3835c20de43e702c2d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af3935c20de43e702c2e"
+  ],
+  "landmark": {
+    "lat": 17.4415606,
+    "lng": 78.3796417
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL",
+      "SHOPPERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION",
+      "HOME_UPGRADES"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Ad Space at Laxmi Infobahn, Hyderabad - Kokapet & Financial District",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 120000,
+  "id": "68d13dea142209a755c4968d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13deb142209a755c4968e"
+  ],
+  "landmark": {
+    "lat": 17.3806863,
+    "lng": 78.3244788
+  },
+  "discountedPricing": {
+    "pricePerDay": 4800,
+    "pricePerMonth": 120000
+  },
+  "pricePerDay": 4800,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "RESIDENTIAL"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 4800,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 5760,
+        "savings": 0,
+        "totalPrice": 5760
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 5760,
+        "savings": 0,
+        "totalPrice": 40320
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 4800,
+        "savings": 0,
+        "totalPrice": 144000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Prime Advertising Space in Elemental, Financial District, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 36000,
+  "id": "68d13cca142209a755c49667",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13ccb142209a755c49668"
+  ],
+  "landmark": {
+    "lat": 17.4117312,
+    "lng": 78.3424898
+  },
+  "discountedPricing": {
+    "pricePerDay": 1440,
+    "pricePerMonth": 36000
+  },
+  "pricePerDay": 1440,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "SHOPPERS",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1440,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1728,
+        "savings": 0,
+        "totalPrice": 1728
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1728,
+        "savings": 0,
+        "totalPrice": 12096
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1440,
+        "savings": 0,
+        "totalPrice": 43200
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ZAGGLE PREPAID DWARAKA in Dwaraka Signature Builiding",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2aea935c20de43e702c15",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aea935c20de43e702c16"
+  ],
+  "landmark": {
+    "lat": 17.4490513,
+    "lng": 78.3876008
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "SHOPPERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "PREMIUM_FNB",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Digital Advertising in Gachibowli, Hyderabad - Quick Start @ Sky City",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 60000,
+  "id": "68d13d95142209a755c49683",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d96142209a755c49684"
+  ],
+  "landmark": {
+    "lat": 17.4433571,
+    "lng": 78.38221109999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 2400,
+    "pricePerMonth": 60000
+  },
+  "pricePerDay": 2400,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "RESIDENTIAL",
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 2400,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 2880,
+        "savings": 0,
+        "totalPrice": 2880
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 2880,
+        "savings": 0,
+        "totalPrice": 20160
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 2400,
+        "savings": 0,
+        "totalPrice": 72000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "ANSR - RMZ SPIRE in ANSR - RMZ SPIRE",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2ae0f35c20de43e702bfb",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae0f35c20de43e702bfc"
+  ],
+  "landmark": {
+    "lat": 17.4334031,
+    "lng": 78.3849963
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Raheja 2A Ad Space in HITEC City, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 15000,
+  "id": "68d13d0a142209a755c4966f",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d0b142209a755c49670"
+  ],
+  "landmark": {
+    "lat": 17.4643064,
+    "lng": 78.3762376
+  },
+  "discountedPricing": {
+    "pricePerDay": 600,
+    "pricePerMonth": 15000
+  },
+  "pricePerDay": 600,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "SHOPPERS",
+      "TRAVELERS",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 600,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 720
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 5040
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 600,
+        "savings": 0,
+        "totalPrice": 18000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Advertise at Aurobindo Galaxy Tech Park, Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 63000,
+  "id": "68d13d5f142209a755c4967b",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d60142209a755c4967c"
+  ],
+  "landmark": {
+    "lat": 17.4366329,
+    "lng": 78.3758039
+  },
+  "discountedPricing": {
+    "pricePerDay": 2520,
+    "pricePerMonth": 63000
+  },
+  "pricePerDay": 2520,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 2520,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 3024,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 3024,
+        "savings": 0,
+        "totalPrice": 21168
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 2520,
+        "savings": 0,
+        "totalPrice": 75600
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "HIGHRADIUS TEOLOGIES - U1 in Mindspaces",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 31500,
+  "id": "68d2af6235c20de43e702c33",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af6335c20de43e702c34"
+  ],
+  "landmark": {
+    "lat": 17.4415606,
+    "lng": 78.3796417
+  },
+  "discountedPricing": {
+    "pricePerDay": 1512,
+    "pricePerMonth": 37800
+  },
+  "pricePerDay": 1260,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "STUDENTS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "EDTECH",
+      "HEALTH_WELLNESS"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1260,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 1512,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 1512,
+        "savings": 0,
+        "totalPrice": 10584
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1260,
+        "savings": 0,
+        "totalPrice": 37800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "GAINSIGHT SOFTWARE PRIVATE LIMITED in Divyasree Trinity",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 4500,
+  "id": "68d2ae8e35c20de43e702c11",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2ae8e35c20de43e702c12"
+  ],
+  "landmark": {
+    "lat": 17.447242,
+    "lng": 78.376654
+  },
+  "discountedPricing": {
+    "pricePerDay": 216,
+    "pricePerMonth": 5400
+  },
+  "pricePerDay": 180,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 180,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 216
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 216,
+        "savings": 0,
+        "totalPrice": 1512
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 180,
+        "savings": 0,
+        "totalPrice": 5400
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "CIGNITI TEOLOGIES in Orion Block Ascendas It Park",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2af9c35c20de43e702c3d",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af9d35c20de43e702c3e"
+  ],
+  "landmark": {
+    "lat": 17.4341667,
+    "lng": 78.3852778
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "EDTECH"
+    ],
+    "affluenceTiers": [
+      "AFFLUENT",
+      "HNI"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Optum - Building No. 12B (CBRE) in Optum Global Solution(India) Pvt",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2af8f35c20de43e702c3b",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af9035c20de43e702c3c"
+  ],
+  "landmark": {
+    "lat": 17.438,
+    "lng": 78.385
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "VERIZON - TITUS in Mindspace",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 13500,
+  "id": "68d2af5435c20de43e702c31",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2af5535c20de43e702c32"
+  ],
+  "landmark": {
+    "lat": 17.4415606,
+    "lng": 78.3796417
+  },
+  "discountedPricing": {
+    "pricePerDay": 648,
+    "pricePerMonth": 16200
+  },
+  "pricePerDay": 540,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 540,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 648,
+        "savings": 0,
+        "totalPrice": 648
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 648,
+        "savings": 0,
+        "totalPrice": 4536
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 540,
+        "savings": 0,
+        "totalPrice": 16200
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "SIMPLIWORK OFFICES ERABAD in Hitech City Main Rd Diamond Hills",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "68d28d6d35c20de43e7027fc",
+  "pricePerMonth": 9000,
+  "id": "68d2aec835c20de43e702c1b",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d2aec935c20de43e702c1c"
+  ],
+  "landmark": {
+    "lat": 17.4340985,
+    "lng": 78.3718221
+  },
+  "discountedPricing": {
+    "pricePerDay": 432,
+    "pricePerMonth": 10800
+  },
+  "pricePerDay": 360,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "PREMIUM_FNB",
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "FASHION"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 360,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 432
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 432,
+        "savings": 0,
+        "totalPrice": 3024
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 360,
+        "savings": 0,
+        "totalPrice": 10800
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Digital Billboard at Sattva Octave, Madhapur - High Visibility in Hyderabad",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 15000,
+  "id": "68d13ce9142209a755c4966b",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13cea142209a755c4966c"
+  ],
+  "landmark": {
+    "lat": 17.4347563,
+    "lng": 78.38294859999999
+  },
+  "discountedPricing": {
+    "pricePerDay": 600,
+    "pricePerMonth": 15000
+  },
+  "pricePerDay": 600,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE",
+      "SHOPPERS",
+      "TRAVELERS"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "FASHION",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 600,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 720
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 720,
+        "savings": 0,
+        "totalPrice": 5040
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 600,
+        "savings": 0,
+        "totalPrice": 18000
+      }
+    ]
+  }
+},
+{
+  "galleryImgs": [],
+  "title": "Advertise at Symbyont Smart Space, HITEC City",
+  "allowPerPlayerBooking": null,
+  "workspaceId": "6839e6516ffc3d8eb1e436ca",
+  "pricePerMonth": 45000,
+  "id": "68d13d27142209a755c49673",
+  "numberOfDisplays": 1,
+  "adBoardCategory": "OFFICE",
+  "signageType": "INDOOR_SIGNAGE",
+  "adBoardSubCategory": "CAFETERIA_OFFICE",
+  "playerIds": [
+    "68d13d28142209a755c49674"
+  ],
+  "landmark": {
+    "lat": 17.4328245,
+    "lng": 78.3784348
+  },
+  "discountedPricing": {
+    "pricePerDay": 1800,
+    "pricePerMonth": 45000
+  },
+  "pricePerDay": 1800,
+  "city": "Hyderabad",
+  "targetProfile": {
+    "audienceTypes": [
+      "CORPORATE"
+    ],
+    "avgDailyFootfall": 5000,
+    "likelyPurchaseCategories": [
+      "FINTECH",
+      "HEALTH_WELLNESS",
+      "PREMIUM_FNB"
+    ],
+    "affluenceTiers": [
+      "MASS_AFFLUENT",
+      "AFFLUENT"
+    ]
+  },
+  "rate_slabs": {
+    "basePrice": 1800,
+    "options": [
+      {
+        "label": "Daily rate",
+        "appliedRules": 1,
+        "days": 1,
+        "discountPercentage": 0,
+        "pricePerDay": 2160,
+        "savings": 0,
+        "totalPrice": 2160
+      },
+      {
+        "label": "Weekly rate (7 days)",
+        "appliedRules": 1,
+        "days": 7,
+        "discountPercentage": 0,
+        "pricePerDay": 2160,
+        "savings": 0,
+        "totalPrice": 15120
+      },
+      {
+        "label": "Monthly rate (30 days)",
+        "appliedRules": 0,
+        "days": 30,
+        "discountPercentage": 0,
+        "pricePerDay": 1800,
+        "savings": 0,
+        "totalPrice": 54000
+      }
+    ]
+  }
+}
+]
